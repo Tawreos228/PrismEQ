@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root,
+:root[data-theme="dark"] {
+  font-family:
+    "Segoe UI",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: dark;
+
+  --bg: #101216;
+  --sidebar: #111315;
+  --surface: #191c22;
+  --surface-hover: #23262a;
+  --surface-raised: #24272b;
+  --input: #191b1e;
+  --text: #f0f0f0;
+  --muted: #a4adba;
+  --subtle: #8a93a3;
+  --border: #303338;
+  --line: #26292d;
+  --primary: #eeeeee;
+  --primary-text: #17191b;
+  --primary-hover: #d5d8dc;
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23a4adba' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --green: #a4c8b5;
+  --green-bg: #23322b;
+  --amber: #d8c094;
+  --amber-bg: #332d24;
+  --red: #e0a1a1;
+  --red-bg: #38282b;
+  --radius: 8px;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f7f8fa;
+  --sidebar: #ffffff;
+  --surface: #ffffff;
+  --surface-hover: #f4f6f8;
+  --surface-raised: #f3f5f7;
+  --input: #ffffff;
+  --text: #15171c;
+  --muted: #626976;
+  --subtle: #687385;
+  --border: #e3e6eb;
+  --line: #edf0f3;
+  --primary: #111111;
+  --primary-text: #ffffff;
+  --primary-hover: #30343a;
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --green: #32694f;
+  --green-bg: #e7f1ea;
+  --amber: #816023;
+  --amber-bg: #f7f0e2;
+  --red: #a33939;
+  --red-bg: #faeaea;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family:
+    "Segoe UI",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp monochrome scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--subtle);
+}
+
+/* Remove spin buttons on number inputs */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Clean flat monochrome range sliders */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--primary);
+  border: 1px solid var(--surface);
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--primary);
+  border: 1px solid var(--surface);
+  cursor: pointer;
+}
+
+input[type="range"]:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Native select option theme consistency */
+select option {
+  background-color: var(--surface);
+  color: var(--text);
+}

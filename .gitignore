@@ -1,0 +1,30 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+release/
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Packaged Binaries & Archives
+*.zip
+*.exe
+*.msi
+*.nsis
+
+# Signing Keys & Secrets (never commit!)
+*.key
+*.key.pub
+*.dpapi
+*.pem
+*.pfx
+*.sig
+.env
+.env.*
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
